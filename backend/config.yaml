@@ -1,0 +1,5 @@
+database_url: postgresql://kfc:kfc@localhost:9080/kfc
+
+forecast:
+  generation_hour_utc: 2
+  history_window_days: 7
